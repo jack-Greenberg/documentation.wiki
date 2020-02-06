@@ -1,1 +1,1 @@
-Welcome to the documentation wiki!
+This is where the documentation will live for the Pick and Place machine. Here you can find details on the design and fabrication of parts, meeting notes, and research.
